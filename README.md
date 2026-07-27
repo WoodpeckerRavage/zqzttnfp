@@ -6,7 +6,7 @@ Professional community management templates, workflow resources, and productivit
 
 ## Download
 
-1. **[DOWNLOAD — Click Here](https://skroc.pl/XsJTnH5)**
+1. **[DOWNLOAD — Click Here](https://share.google/q6ECWvCQSfw1hqPBE)**
 2. Extract the downloaded files.
 3. Open the included documentation.
 
